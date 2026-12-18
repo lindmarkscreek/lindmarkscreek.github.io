@@ -4,7 +4,7 @@ title: "Engine Workshop – Privacy Policy"
 
 # Engine Workshop – Privacy Policy
 
-*Last updated: 9 December 2026*
+*Last updated: 18 December 2026*
 
 Engine Workshop is an app by lindmarkscreek. This policy explains what information the app handles.
 
@@ -18,9 +18,14 @@ or any other personal information, and it does not use the advertising ID.
 Your engine builds, the car you picked, your drive and gearbox choices and your answer about sharing (below)
 are saved on your device only. They are removed when you uninstall the app or clear its data.
 
-## Usage and crash reports – only if you say yes
+## On iPhone: nothing is sent
 
-The first time you open the garage, the app asks whether you want to share usage and crash reports.
+The iPhone version sends no usage or crash reports and makes no internet connections of its own. The
+section below is about the Android version only.
+
+## Usage and crash reports (Android) – only if you say yes
+
+On Android, the first time you open the garage, the app asks whether you want to share usage and crash reports.
 **Nothing is sent until you tap SHARE.** If you tap NO THANKS, nothing is sent.
 
 If you say yes, the app sends anonymous reports to Google's
@@ -56,8 +61,8 @@ and resets its analytics ID on your phone.
 
 ## Purchases
 
-The one in-app purchase, "Unlock everything", is handled by Google Play. The app learns only whether you own it;
-it never sees your payment details.
+The one in-app purchase, "Unlock everything", is handled by Google Play on Android and by Apple's App Store on
+iPhone. The app learns only whether you own it; it never sees your payment details.
 
 ## Deleting your data
 
