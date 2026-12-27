@@ -4,7 +4,7 @@ title: "Engine Workshop – Privacy Policy"
 
 # Engine Workshop – Privacy Policy
 
-*Last updated: 18 December 2026*
+*Last updated: 27 December 2026*
 
 Engine Workshop is an app by lindmarkscreek. This policy explains what information the app handles.
 
@@ -39,7 +39,8 @@ What is sent:
   advertising ID, and not linked to your name or Google account);
 - which screens you open, which cars you look at and try, which engine layout and size you build, dyno results,
   0–100 km/h and quarter-mile times, and how long you spend on the bench and in the test drive;
-- whether you opened the unlock note and whether a purchase went through, was pending or was cancelled
+- whether you opened the unlock note and whether a purchase went through, was pending or was cancelled, and for
+  one that could not go through, why, and whether the phone was online at that moment
   (never any payment details – Google Play handles the payment);
 - how smoothly the app ran: frame rate, sound dropouts, the phone's temperature state, and engine faults such
   as an engine that would not start;
