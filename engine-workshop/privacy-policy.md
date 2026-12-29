@@ -41,6 +41,10 @@ What is sent:
   0–100 km/h and quarter-mile times, and how long you spend on the bench and in the test drive;
 - how the test drive is used: the traffic, steering and gearbox settings, how many cars you pass or run into and how
   often you change lane;
+- which of two cars the app started you on (picked at random for new players, so we can compare them), and how often and how
+  long you play;
+- which screen you leave the app from, which engine settings you change (not the values), how often you rev the engine on the
+  bench, how your first drive went, and whether the phone's media volume was off, low or normal;
 - whether you opened the unlock note and whether a purchase went through, was pending or was cancelled, and for
   one that could not go through, why, and whether the phone was online at that moment
   (never any payment details – Google Play handles the payment);
